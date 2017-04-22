@@ -13,3 +13,5 @@ Pode-se usar os dois
 * *Digest::SHA3 v0.24*: `sha3sum -a 256 *.mkv  > sha3-256sum.txt` 
 
 Atualmente adotando `sha3sum -a 256 * | grep -v sha3-256sum.txt > sha3-256sum.txt`. Ideal seria um comando que não repita o cálculo sobre os arquivos já registrados.
+
+PS: ver também [justificativa de uso da base58-alfabeto-bitcoin](https://en.bitcoin.it/wiki/Base58Check_encoding).
