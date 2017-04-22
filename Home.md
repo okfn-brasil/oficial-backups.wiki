@@ -30,3 +30,18 @@ I am using, as a kind of `sha3-256sum` command,
 
 There are Linux-distribution plans to implement a deffinitive `sha3-256sum` command, or to offer a real *SHA-3 FIPS 202 standard*  of 2015? ... or the tendency is to stay with `keccak256sum`? 
 
+----------
+
+Outras dicas:
+
+* [Proper SHA3 implementation?](https://github.com/phusion/digest-sha3-ruby/issues/5)
+* ...
+
+Como o próprio [Linus já explicou](https://plus.google.com/+LinusTorvalds/posts/7tp2gYWQugL), o git não corre risco algum de integridade com SHA1 (alias [este experimento](http://stackoverflow.com/a/34599081/287948) comprovou) e, como foi [explicado aqui](https://crypto.stackexchange.com/q/44277/42893), diferentes checksums se reforçam a garantia de autenticidade. 
+
+Método das duas hashes:
+
+1. Integridade SHA1 (futuro SHA256) no `git fsck` (comando que confirma os hashes do próprio git), com garantia parcial de autenticidade.
+2. Integridade adicional e autenticidade mais robusta, SHA3-256 de cada arquivo.
+
+
