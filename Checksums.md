@@ -15,3 +15,9 @@ Pode-se usar os dois
 Atualmente adotando `sha3sum -a 256 * | grep -v sha3-256sum.txt > sha3-256sum.txt`. Ideal seria um comando que não repita o cálculo sobre os arquivos já registrados.
 
 PS: ver também [justificativa de uso da base58-alfabeto-bitcoin](https://en.bitcoin.it/wiki/Base58Check_encoding).
+
+Certo é criar um só comando shell que faça tudo isso ... melhor instalar no `/opt/okbr/doo-sha3sum.sh`
+
+     sha3sum -a 256 * | grep -v sha3-256sum | /opt/okbr/base58bitcoin.pl checksum \
+      > sha3-256sum.base58bitcoin.txt
+
