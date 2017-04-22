@@ -19,5 +19,5 @@ PS: ver também [justificativa de uso da base58-alfabeto-bitcoin](https://en.bit
 Certo é criar um só comando shell que faça tudo isso ... melhor instalar no `/opt/okbr/doo-sha3sum.sh`
 
      sha3sum -a 256 * | grep -v sha3-256sum | /opt/okbr/base58bitcoin.pl checksum \
-      > sha3-256sum.base58bitcoin.txt
+      > sha3-256sum.b58btc.txt
 
