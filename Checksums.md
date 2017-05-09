@@ -25,5 +25,3 @@ Existem fortes justificativas para o uso do  SHA3 neste contexto:
 > 
 > Keccak uses the sponge function for creating the cryptographic hash, which truly sets it apart from SHA1 and SHA2. This means any successful attack against SHA1 or SHA2 will likely be ineffective on SHA3.<br/> [Aaron (2014)](https://pthree.org/2014/04/30/sha3-keccak-in-linux/)
 
-> To make it clearer that Ethereum uses KECCAK-256 instead of the NIST standardized SHA-3 hash function. <br/> [ETF (2016)](https://ethereum.stackexchange.com/a/9969)
-
