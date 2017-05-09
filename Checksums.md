@@ -7,7 +7,7 @@ Quanto a uma garantia maior na autenticidade e algum reforço na **[preservaçã
 * Ser um algoritmo  atualmente (2017) imune a ataques (ex. SHA2 ou SHA3); 
 * Ser um *hash* baseado em algortimo bem diferente (ex. SHA3).
 
-O algoritmo SHA3 pode ser testado com a string vazia e outros testes simples para garantir que não haja confusão com o algoritmo  *Keccak-256*: o [UBUNTU sha3sum](http://manpages.ubuntu.com/manpages/xenial/man1/sha3sum.1p.html) é de fato o padrão SHA3, ver [teste online](http://emn178.github.io/online-tools/sha3_256.html). Pode-se usar os dois:
+O algoritmo SHA3 pode ser testado com a string vazia e outros testes simples para garantir que não haja confusão com o algoritmo  *Keccak-256*: o [UBUNTU sha3sum](http://manpages.ubuntu.com/manpages/xenial/man1/sha3sum.1p.html) é de fato o [*SHA3 do padrão FIPS 202 de 2015*](https://en.wikipedia.org/wiki/SHA-3), ver [teste online](http://emn178.github.io/online-tools/sha3_256.html). Pode-se usar os dois:
 
 * *RHash v1.3.3*: `rhash --output=sha3-256sum.txt --sha3-256 *.mkv` 
 * *Digest::SHA3 v0.24*: `sha3sum -a 256 *.mkv  > sha3-256sum.txt` 
