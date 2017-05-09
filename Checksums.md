@@ -18,7 +18,9 @@ Ver implementação e usar executável de [base58perl.pl](https://github.com/okf
 
 ## Notas e referências
 
-Existem fortes justificativas para o uso do  SHA3 neste contexto de complementariedade, tanto ao SHA1 como ao SHA2: 
+* A certificação SHA1 dos arquivos *git* não é exatamente a mesma que a oferecida pelo comando `sha1sum`, mas pode ser obtida uma certificação de igual valor com `git hash-object $file` ou `git ls-files -s *`. <br/>Essa diferença se deve ao fato de o sistema *git*  usar o SHA1 do conteúdo do arquivo concatenado ao seu tamanho.[[ref](http://stackoverflow.com/a/24283352/287948)]
+
+* Existem fortes justificativas para o uso do  SHA3 neste contexto de complementariedade, tanto ao SHA1 como ao SHA2: 
 
 > One of the reasons why SHA-3 was chosen to be what it was is that it uses rather different techniques (a sponge construction, whereas MD5, SHA-1 and SHA-2 all used a Merkle-Damgård construction), so it's very unlikely that both will be broken at the same time <br/>[Gilles (2017)](https://crypto.stackexchange.com/a/44281/42893)
 
