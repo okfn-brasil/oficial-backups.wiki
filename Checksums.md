@@ -1,5 +1,7 @@
 
-Importante lembrar que o próprio *git* já garante a integridade dos arquivos através de SHA1, e que está previsto num  futuro não muito distante a transição para o uso de *SHA2* (provavelmente SHA2-256). Conforme [crypto.stackexchange/44277](https://crypto.stackexchange.com/questions/44277/how-to-improve-long-term-duration-of-standard-checksum-for-authenticity-purposes) para a preservação de longo prazo o ideal é utilizar uma segunda *hash* baseada em algoritmo diferente, assegurando as duas coisas: 
+Todo repositório *git* padrão já vem munido de *checksum* [SHA1](https://en.wikipedia.org/wiki/SHA-1), o que garante a **[integridade física](https://en.wikipedia.org/wiki/Data_integrity#Physical_integrity)** dos arquivos durante as operações cotidianas e, em parte a sua [autenticidade](https://en.wikipedia.org/wiki/Message_authentication) com relação à fonte original. Também importante lembrar que está prevista,  [num futuro não muito distante, a transição](https://plus.google.com/+LinusTorvalds/posts/7tp2gYWQugL) para o uso de *SHA2* (provavelmente SHA2-256).
+
+Quanto a uma garantia maior na autenticidade e algum reforço na **[preservação de longo prazo](https://en.wikipedia.org/wiki/Digital_preservation)**, conforme [crypto.stackexchange/44277](https://crypto.stackexchange.com/questions/44277/how-to-improve-long-term-duration-of-standard-checksum-for-authenticity-purposes) para a preservação de longo prazo o ideal é utilizar uma segunda *hash* baseada em algoritmo diferente, assegurando as duas coisas: 
 
 * Somado ao SHA1, garante vida longa ao checksum, pois o ataque precisa satisfazer simultaneamente a dois *hashes*;
 * Ser um algoritmo  atualmente (2017) imune a ataques (ex. SHA2 ou SHA3); 
