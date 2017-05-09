@@ -18,7 +18,7 @@ Ver implementação e usar executável de [base58perl.pl](https://github.com/okf
 
 ## Notas e referências
 
-Existem fortes justificativas para o uso do  SHA3 neste contexto: 
+Existem fortes justificativas para o uso do  SHA3 neste contexto de complementariedade, tanto ao SHA1 como ao SHA2: 
 
 > One of the reasons why SHA-3 was chosen to be what it was is that it uses rather different techniques (a sponge construction, whereas MD5, SHA-1 and SHA-2 all used a Merkle-Damgård construction), so it's very unlikely that both will be broken at the same time <br/>[Gilles (2017)](https://crypto.stackexchange.com/a/44281/42893)
 
