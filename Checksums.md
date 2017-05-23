@@ -1,7 +1,9 @@
 
 Todo repositório *git* padrão já vem munido de *checksum* [SHA1](https://en.wikipedia.org/wiki/SHA-1), o que garante a **[integridade física](https://en.wikipedia.org/wiki/Data_integrity#Physical_integrity)** dos arquivos durante as operações cotidianas e, em parte, a sua [autenticidade](https://en.wikipedia.org/wiki/Message_authentication) com relação à fonte original. <br/>PS: também importante lembrar que está prevista,  [num futuro não muito distante, a atualização do *git*](https://plus.google.com/+LinusTorvalds/posts/7tp2gYWQugL) para o uso de outra *hash* (poderia até ser SHA2-256 mas ninguém definiu ainda).
 
-Essa mesma garantia pode ser ampliada se acrescentamos mais uma *hash*. Alguns protocolos concatenam duas *hashes* outros registram elas em separado. O importante é que os fatores de proteção das duas *hashes* são multiplicados, resultando em um fator muito maior do que qualquer das hashes sozinha. Como ao longo de anos (ou décadas) o fator decresce, é importante que seja grande, quando se fala de preservação digital.
+Essa mesma garantia pode ser ampliada se acrescentamos mais uma *hash*. Alguns protocolos concatenam duas *hashes* outros registram elas em separado. O importante é que a teoria diz que os fatores de proteção das duas *hashes* serão multiplicados, resultando em um fator muito maior do que qualquer das hashes sozinha. Como ao longo de anos (ou décadas) o fator decresce, é importante que seja grande.
+
+-----
 
 Quanto a uma garantia maior na autenticidade e algum reforço na **[preservação de longo prazo](https://en.wikipedia.org/wiki/Digital_preservation)**, conforme [crypto.stackexchange/44277](https://crypto.stackexchange.com/questions/44277/how-to-improve-long-term-duration-of-standard-checksum-for-authenticity-purposes) o ideal é utilizar uma segunda *hash* baseada em algoritmo diferente, assegurando as duas coisas: 
 
