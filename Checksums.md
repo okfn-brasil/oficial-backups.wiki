@@ -31,3 +31,6 @@ Ver implementação e usar executável de [base58perl.pl](https://github.com/okf
 > 
 > Keccak uses the sponge function for creating the cryptographic hash, which truly sets it apart from SHA1 and SHA2. This means any successful attack against SHA1 or SHA2 will likely be ineffective on SHA3.<br/> [Aaron (2014)](https://pthree.org/2014/04/30/sha3-keccak-in-linux/)
 
+-----
+
+Quanto à reprodutibilidade do SHA1 apresentado pelo *git*, temos a equivalência <br/>&nbsp; `echo -e 'blob 16\0Hello, \r\nWorld!' | shasum`  <br/>&nbsp; **==** `echo -e 'Hello, \r\nWorld!' | git hash-object --stdin --no-filters`  <br/>e será ainda equivalente com `\n` e 15.
