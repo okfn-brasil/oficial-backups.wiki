@@ -34,3 +34,5 @@ Ver implementação e usar executável de [base58perl.pl](https://github.com/okf
 -----
 
 Quanto à reprodutibilidade do SHA1 apresentado pelo *git*, temos a equivalência <br/>&nbsp; `echo -e 'blob 16\0Hello, \r\nWorld!' | shasum`  <br/>&nbsp; **==** `echo -e 'Hello, \r\nWorld!' | git hash-object --stdin --no-filters`  <br/>e será ainda equivalente com `\n` e 15.
+
+PS: ver também [comentários finais de Linus](http://marc.info/?l=git&m=148787047422954).
