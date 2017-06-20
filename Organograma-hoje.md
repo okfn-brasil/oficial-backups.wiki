@@ -1,3 +1,4 @@
+Organograma baseado no [Estatuto da OKBr](ok.org.br/estatuto) e nos dados de   http://ok.org.br/time e http://ok.org.br/membros .
 
 [ ![](https://yuml.me/a2fce2a8) ](https://yuml.me/a2fce2a8)
 
