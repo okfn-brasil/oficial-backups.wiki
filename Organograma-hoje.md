@@ -1,0 +1,30 @@
+
+[ ![](https://yuml.me/a2fce2a8) ](https://yuml.me/a2fce2a8)
+
+```
+[ASSEMBLEIA|membros efetivos]
+[CONSELHO DELIBETATIVO|*Bruna;Anna;Everton;Fernando;Luciano;Rodrigo;Tiago]
+[CONSELHO FISCAL|Célio;Filippe;Oda]
+[DIRETOR EXECUTIVO|Ariel]
+[CONTADORES|Patricia;Raul;Salma]
+[COMUNICAÇÃO|Elza]
+
+[ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
+[ASSEMBLEIA]---[CONSELHO FISCAL]
+[CONSELHO DELIBETATIVO]---[DIRETOR EXECUTIVO]
+[CONSELHO DELIBETATIVO]---[Programas contínuos]
+
+[DIRETOR EXECUTIVO]---[COMUNICAÇÃO]
+[DIRETOR EXECUTIVO]---[CONTADORES]
+[DIRETOR EXECUTIVO]---[Gestão de Projetos]
+
+[DIRETOR EXECUTIVO]---[Plataforma de Projetos]
+
+[Plataforma de Projetos]---[EuVoto]
+[Plataforma de Projetos]---[QueriDO|Peter;Bruna]
+
+[Programas contínuos]---[GastosAbertos|Thiago Rondon]
+[Programas contínuos]---[Escola de Dados|Natália]
+[Programas contínuos]---[Cuidando|Gisele]
+[Programas contínuos]---[Open Index|Ariel]
+```
