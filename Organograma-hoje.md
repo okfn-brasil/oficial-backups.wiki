@@ -1,6 +1,6 @@
 Organograma baseado no [Estatuto da OKBr](ok.org.br/estatuto) e nos dados de   http://ok.org.br/time e http://ok.org.br/membros .
 
-[ ![](https://yuml.me/a2fce2a8) ](https://yuml.me/a2fce2a8)
+[ ![](https://yuml.me/09a2a1a1) ](https://yuml.me/09a2a1a1)
 
 ```
 [ASSEMBLEIA|membros efetivos]
@@ -23,9 +23,11 @@ Organograma baseado no [Estatuto da OKBr](ok.org.br/estatuto) e nos dados de   h
 
 [Plataforma de Projetos]---[EuVoto]
 [Plataforma de Projetos]---[QueriDO|Peter;Bruna]
+[Plataforma de Projetos]---[ETC|etc]
 
 [Programas contínuos]---[GastosAbertos|Thiago Rondon]
 [Programas contínuos]---[Escola de Dados|Natália]
 [Programas contínuos]---[Cuidando|Gisele]
-[Programas contínuos]---[Open Index|Ariel]
+[Programas contínuos]---[Open Data Index|Ariel]
+[Programas contínuos]---[...|...]
 ```
