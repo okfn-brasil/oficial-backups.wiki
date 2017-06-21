@@ -3,6 +3,7 @@ Organograma baseado no [Estatuto da OKBr](ok.org.br/estatuto) e nos dados de   h
 [ ![](https://yuml.me/09a2a1a1) ](https://yuml.me/09a2a1a1)
 
 Não existe *Conselho Consultivo* no Estatuto, e o *Conselho Fiscal* não tem uma atuação intensiva, reúne-se apenas para as assembleias ordinárias. Sob a *Diretoria Executiva* estão os "departamentos" e a *Plataforma de Projetos*.
+
 Os *Programas Contínuos* tais como Escola Aberta, Serenata e Gastos Abertos, são autônomos, com seus respectivos Regimentos Internos e organogramas, reportam-se apenas ao *Conselho Deliberativo*. 
 
 ```
