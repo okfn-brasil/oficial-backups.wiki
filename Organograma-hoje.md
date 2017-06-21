@@ -35,3 +35,4 @@ Os *Programas Contínuos* tais como Escola Aberta, Serenata e Gastos Abertos, s�
 [Programas contínuos]---[Open Data Index|Ariel]
 [Programas contínuos]---[...|...]
 ```
+Ver previsão de organização seguinte em [[Organograma da semana que vem]].
