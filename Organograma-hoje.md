@@ -36,3 +36,36 @@ Os *Programas Contínuos* tais como Escola Aberta, Serenata e Gastos Abertos, s�
 [Programas contínuos]---[...|...]
 ```
 Ver previsão de organização seguinte em [[Organograma da semana que vem]].
+
+----
+
+Outra visão ...
+
+![](https://yuml.me/43bbcd06)
+
+```
+[note: Organograma da OKBr hoje. Em caixas azuladas os elementos previstos pelo Estatuto.{bg:peachpuff}]
+
+[ASSEMBLEIA|membros efetivos{bg:skyblue}]
+[CONSELHO DELIBETATIVO|*Bruna;Anna;Everton;Fernando;Luciano;Rodrigo;Tiago{bg:skyblue}]
+[CONSELHO FISCAL|Célio;Filippe;Oda{bg:skyblue}]
+[DIRETORIA EXECUTIVA|Ariel{bg:skyblue}]
+
+
+[ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
+[ASSEMBLEIA]---[CONSELHO FISCAL]
+[CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
+
+[DIRETORIA EXECUTIVA]---[Comunicação|Elza]
+[DIRETORIA EXECUTIVA]---[Contabilidade|Patricia;Raul;Salma]
+
+[DIRETORIA EXECUTIVA]---[EuVoto|Ariel]
+[DIRETORIA EXECUTIVA]---[CiênciaAberta|Abdo]
+[DIRETORIA EXECUTIVA]---[QueriDO|Bruna;Marco;Peter]
+[DIRETORIA EXECUTIVA]---[ETC|etc]
+
+[CONSELHO DELIBETATIVO]---[Escola de Dados|Natália]
+[CONSELHO DELIBETATIVO]---[Cuidando|Gisele]
+[CONSELHO DELIBETATIVO]---[Open Data Index BR|Ariel]
+[CONSELHO DELIBETATIVO]---[GastosAbertos|Thiago Rondon]
+```
