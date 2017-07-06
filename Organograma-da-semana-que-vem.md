@@ -50,3 +50,52 @@ Código-fonte para dos diagramas, gerados por http://yuml.me
 [Incubadora de programas e projetos]---[OFICIAL.NEWS|Peter]
 [Incubadora de programas e projetos]---[...|...]
 ```
+
+-----
+
+Versão final!
+
+```
+[note: Organograma proposto da OKBr. Em caixas azuladas os elementos previstos pelo Estatuto, em violeta os departamentos, em esverdeado as caixas agrupadoas.{bg:peachpuff}]
+
+[ASSEMBLEIA|membros efetivos{bg:skyblue}]
+[CONSELHO DELIBETATIVO|*Bruna;Anna;Everton;Fernando;Luciano;Rodrigo;Tiago{bg:skyblue}]
+[CONSELHO FISCAL|Célio;Filippe;Oda{bg:skyblue}]
+[DIRETORIA EXECUTIVA|Ariel{bg:skyblue}]
+
+[Plataforma de Projetos{bg:yellowgreen}]
+[Programas Contínuos{bg:yellowgreen}]
+
+[Departamento de Finanças{bg:violet}]
+[Departamento de Comunicação{bg:violet}]
+[Departamento de Infraestrutura e Transparência{bg:violet}]
+
+
+[ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
+[ASSEMBLEIA]---[CONSELHO FISCAL]
+
+[CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
+[CONSELHO DELIBETATIVO]---[Programas Contínuos]
+
+[CONSELHO FISCAL]---[Departamento de Infraestrutura e Transparência|Peter]
+
+[DIRETORIA EXECUTIVA]---[Departamento de Comunicação|Elza]
+[DIRETORIA EXECUTIVA]---[Departamento de Finanças|Patricia;Raul;Salma]
+[DIRETORIA EXECUTIVA]---[Departamento de Infraestrutura e Transparência]
+[DIRETORIA EXECUTIVA]---[Plataforma de Projetos]
+
+[Plataforma de Projetos]---[EuVoto|Ariel]
+[Plataforma de Projetos]---[QueriDO|Bruna]
+[Plataforma de Projetos]---[...|...]
+
+[Programas Contínuos]---[Escola de Dados|Natália]
+[Programas Contínuos]---[Open Data Index BR|Ariel]
+[Programas Contínuos]---[Gastos Abertos|Thiago]
+[Programas Contínuos]---[etc|etc]
+```
+
+![](https://yuml.me/c6713235)
+
+Ou expandindo com programas e projetos:
+
+![](https://yuml.me/39019ce2)
