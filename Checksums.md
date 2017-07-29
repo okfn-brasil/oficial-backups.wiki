@@ -1,7 +1,11 @@
+Explicações e justificativas para o uso de  `git` com [`sha3-base58.pl`](https://git.ok.org.br/oficial-backups/blob/master/sha3-base58.pl) na preservação digital.
 
-Todo repositório *git* padrão já vem munido de *checksum* [SHA1](https://en.wikipedia.org/wiki/SHA-1), o que garante a **[integridade física](https://en.wikipedia.org/wiki/Data_integrity#Physical_integrity)** dos arquivos durante as operações cotidianas e, em parte, a sua [autenticidade](https://en.wikipedia.org/wiki/Message_authentication) com relação à fonte original. <br/>PS: também importante lembrar que está prevista,  [num futuro não muito distante, a atualização do *git*](https://plus.google.com/+LinusTorvalds/posts/7tp2gYWQugL) para o uso de outra *hash*.
+----
 
-Essa mesma garantia pode ser ampliada se acrescentamos mais uma *hash*. Alguns protocolos concatenam duas *hashes* outros registram elas em separado. O importante é que a teoria diz que os fatores de proteção das duas *hashes* serão multiplicados, resultando em um fator muito maior do que qualquer das hashes sozinha. Como ao longo de anos (ou décadas) o fator decresce, é importante que seja grande.
+Todo repositório *git* padrão já vem munido de *checksum* [SHA1](https://en.wikipedia.org/wiki/SHA-1), o que garante a **[integridade física](https://en.wikipedia.org/wiki/Data_integrity#Physical_integrity)** dos arquivos durante as operações cotidianas e, em parte, a sua [autenticidade](https://en.wikipedia.org/wiki/Message_authentication) com relação à fonte original. <br/>PS: importante lembrar que está previsto,  para [um futuro não muito distante, a atualização do *git*](https://plus.google.com/+LinusTorvalds/posts/7tp2gYWQugL) substituindo SHA1 por outra *hash*.
+
+Essa mesma garantia pode ser ampliada se acrescentamos mais uma *hash*. Alguns protocolos concatenam duas *hashes* outros registram elas em separado. O importante é que a teoria diz que os fatores de proteção das duas *hashes* serão multiplicados, resultando em um fator muito maior do que qualquer das hashes sozinha. 
+<br/>E é importante que o fator seja grande, o suficiente para assegurar por no mínimo uma década a autenticidade do que foi "assinado" pelas *hashes* &mdash; como ao longo dos anos o poder computacional e o conhecimento dos hackers aumenta, o risco de se quebrar a criptografia de uma hash vai aumentando, e o *fator de segurança* da *hash* decrescendo. 
 
 -----
 
@@ -18,7 +22,7 @@ O algoritmo SHA3 pode ser testado com a string vazia e outros testes simples par
 
 Exemplo completo: `sha3sum -a 256 * | grep -v sha3-256sum.txt > sha3-256sum.txt`. Para simplificar o comando e evitar que  repita o cálculo sobre os arquivos já registrados foi implementado um script Perl. Aproveitou-se o mesmo script para compactar a string usando uma representação de base superior a 16. Optou-se por base-58 ao invés da base-64. Ver [justificativa de uso da base58-alfabeto-bitcoin](https://en.bitcoin.it/wiki/Base58Check_encoding). 
 
-Ver implementação e usar executável de [base58perl.pl](https://github.com/okfn-brasil/discussOKBr-assets/blob/master/base58perl.pl).
+Ver implementação e usar executável de [`sha3-base58.pl`](https://git.ok.org.br/oficial-backups/blob/master/sha3-base58.pl).
 
 ## Notas e referências
 
