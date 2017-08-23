@@ -99,3 +99,35 @@ Versão final!
 Ou expandindo com programas e projetos:
 
 ![](https://yuml.me/39019ce2)
+
+----
+
+Versão compacta:
+```
+[ASSEMBLEIA|~30 membros efetivos{bg:skyblue}]
+[CONSELHO DELIBETATIVO|~7 conselheiros{bg:skyblue}]
+[CONSELHO FISCAL|~2 conselheiros{bg:skyblue}]
+[DIRETORIA EXECUTIVA|1 diretor{bg:skyblue}]
+
+[Plataforma de Projetos{bg:yellowgreen}]
+[Programas Contínuos{bg:yellowgreen}]
+
+[Departamento de Finanças{bg:violet}]
+[Departamento de Comunicação{bg:violet}]
+[Departamento de Infraestrutura e Transparência{bg:violet}]
+
+[ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
+[ASSEMBLEIA]---[CONSELHO FISCAL]
+
+[CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
+[CONSELHO DELIBETATIVO]---[Programas Contínuos]
+
+[CONSELHO FISCAL]---[Departamento de Infraestrutura e Transparência|Peter]
+
+[DIRETORIA EXECUTIVA]---[Departamento de Comunicação|Elza]
+[DIRETORIA EXECUTIVA]---[Departamento de Finanças|Patricia;Raul;Salma]
+[DIRETORIA EXECUTIVA]---[Departamento de Infraestrutura e Transparência]
+[DIRETORIA EXECUTIVA]---[Plataforma de Projetos]
+```
+
+https://yuml.me/0ba65a2b
