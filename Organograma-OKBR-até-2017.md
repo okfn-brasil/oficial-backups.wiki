@@ -1,4 +1,4 @@
-Organograma baseado no [Estatuto da OKBr](ok.org.br/estatuto) e nos dados de   http://ok.org.br/time e http://ok.org.br/membros .
+Organograma baseado no [Estatuto da OKBr](ok.org.br/estatuto) e nos dados de   http://ok.org.br/time e http://ok.org.br/membros . VIGENTE até 2016 e inicio de 2017 ou mais.
 
 [ ![](https://yuml.me/09a2a1a1) ](https://yuml.me/09a2a1a1)
 
