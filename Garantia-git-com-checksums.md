@@ -1,4 +1,6 @@
-Explicações e justificativas para o uso de  `git` com [`sha3-base58.pl`](https://git.ok.org.br/oficial-backups/blob/master/sha3-base58.pl) na preservação digital.
+Estratégia para a garantia de autenticidade através do *git* e de *checksums* dos bitcoins, para uma perspectiva de 20 anos. 
+
+A seguir as explicações e justificativas para o algoritmo [`sha3-base58.pl`](https://git.ok.org.br/oficial-backups/blob/master/sha3-base58.pl) na complementação do SHA1 encadeado do *git*.
 
 ----
 
