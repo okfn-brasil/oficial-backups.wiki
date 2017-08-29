@@ -1,3 +1,6 @@
+
+## Estudo de diff no whois
+
 ```
 diff cuidando.org.br.txt  /tmp/whois/cuidando.org.br.txt | wc -l
 46
@@ -18,7 +21,7 @@ diff escolaDeDados.org.txt  /tmp/whois/escolaDeDados.org.txt | wc -l
 23
 diff queremossaber.org.br.txt  /tmp/whois/queremossaber.org.br.txt| wc -l
 22
-
+```
 
 ## Periferias do checksum
 
