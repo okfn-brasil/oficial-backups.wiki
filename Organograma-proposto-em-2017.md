@@ -1,4 +1,4 @@
-Baseado no [[Organograma hoje]], extensões naturais e já prevendo responsabilizações mais explícitas por Regimento Interno.
+Baseado no [[Organograma OKBR até 2016]], extensões naturais e já prevendo responsabilizações mais explícitas por Regimento Interno.
 
 [ ![](https://yuml.me/4acfc98d) ](https://yuml.me/4acfc98d)
 
