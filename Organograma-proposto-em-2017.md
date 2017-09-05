@@ -103,18 +103,19 @@ Ou expandindo com programas e projetos:
 ----
 
 Versão compacta:
+![](https://yuml.me/694f53d5)
 ```
 [ASSEMBLEIA|~30 membros efetivos{bg:skyblue}]
 [CONSELHO DELIBETATIVO|~7 conselheiros{bg:skyblue}]
-[CONSELHO FISCAL|~2 conselheiros{bg:skyblue}]
-[DIRETORIA EXECUTIVA|1 diretor{bg:skyblue}]
+[CONSELHO FISCAL|~3 conselheiros{bg:skyblue}]
+[DIRETORIA EXECUTIVA|2 diretores remunerados{bg:skyblue}]
 
-[Plataforma de Projetos{bg:yellowgreen}]
-[Programas Contínuos{bg:yellowgreen}]
+[Plataforma de Projetos|Comitê de ativos{bg:yellowgreen}]
+[Programas Contínuos|Comitê de ativos{bg:yellowgreen}]
 
-[Departamento de Finanças{bg:violet}]
-[Departamento de Comunicação{bg:violet}]
-[Departamento de Infraestrutura e Transparência{bg:violet}]
+[Departamento de Finanças|1 escrit. contábil{bg:violet}]
+[Departamento de Comunicação|1+ RH remunerado{bg:violet}]
+[Departamento de Infraestrutura e Transparência|1  RH remunerado{bg:violet}]
 
 [ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
 [ASSEMBLEIA]---[CONSELHO FISCAL]
@@ -122,10 +123,10 @@ Versão compacta:
 [CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
 [CONSELHO DELIBETATIVO]---[Programas Contínuos]
 
-[CONSELHO FISCAL]---[Departamento de Infraestrutura e Transparência|Peter]
+[CONSELHO FISCAL]---[Departamento de Infraestrutura e Transparência]
 
-[DIRETORIA EXECUTIVA]---[Departamento de Comunicação|Elza]
-[DIRETORIA EXECUTIVA]---[Departamento de Finanças|Patricia;Raul;Salma]
+[DIRETORIA EXECUTIVA]---[Departamento de Comunicação]
+[DIRETORIA EXECUTIVA]---[Departamento de Finanças]
 [DIRETORIA EXECUTIVA]---[Departamento de Infraestrutura e Transparência]
 [DIRETORIA EXECUTIVA]---[Plataforma de Projetos]
 ```
