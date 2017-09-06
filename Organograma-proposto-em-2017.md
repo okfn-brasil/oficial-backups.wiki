@@ -173,3 +173,29 @@ Resumo2
 [DIRETORIA EXECUTIVA]---[Departamento de Comunicação]
 [DIRETORIA EXECUTIVA]---[Departamento de Finanças]
 ```
+
+
+------
+
+## Final de 2017
+
+```
+
+[ASSEMBLEIA|~30 membros efetivos{bg:skyblue}]
+[CONSELHO DELIBETATIVO|~7 conselheiros{bg:skyblue}]
+[CONSELHO FISCAL|~3 conselheiros{bg:skyblue}]
+[DIRETORIA EXECUTIVA|2 diretores{bg:skyblue}]
+
+[ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
+[ASSEMBLEIA]---[CONSELHO FISCAL]
+[CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
+
+[Departamento de Finanças|1 escrit. contábil{bg:violet}]
+[Departamento de Comunicação|1 RH remunerado{bg:violet}]
+
+[DIRETORIA EXECUTIVA]---[Departamento de Comunicação]
+[DIRETORIA EXECUTIVA]---[Departamento de Finanças]
+[Departamento de Infraestrutura e Transparência|1  RH remunerado{bg:violet}]
+[CONSELHO FISCAL]---[Departamento de Infraestrutura e Transparência]
+[DIRETORIA EXECUTIVA]---[Departamento de Infraestrutura e Transparência]
+```
