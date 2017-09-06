@@ -180,22 +180,22 @@ Resumo2
 ## Final de 2017
 
 ```
-
 [ASSEMBLEIA|~30 membros efetivos{bg:skyblue}]
-[CONSELHO DELIBETATIVO|~7 conselheiros{bg:skyblue}]
+[CONSELHO DELIBERATIVO|~7 conselheiros{bg:skyblue}]
 [CONSELHO FISCAL|~3 conselheiros{bg:skyblue}]
-[DIRETORIA EXECUTIVA|2 diretores{bg:skyblue}]
+[DIRETORIA EXECUTIVA E ADJUNTA|2 diretores remunerados{bg:skyblue}]
 
-[ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
+[ASSEMBLEIA]---[CONSELHO DELIBERATIVO]
 [ASSEMBLEIA]---[CONSELHO FISCAL]
-[CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
+[CONSELHO DELIBERATIVO]---[DIRETORIA EXECUTIVA E ADJUNTA]
 
 [Departamento de Finanças|1 escrit. contábil{bg:violet}]
 [Departamento de Comunicação|1 RH remunerado{bg:violet}]
 
-[DIRETORIA EXECUTIVA]---[Departamento de Comunicação]
-[DIRETORIA EXECUTIVA]---[Departamento de Finanças]
+[DIRETORIA EXECUTIVA E ADJUNTA]---[Departamento de Comunicação]
+[DIRETORIA EXECUTIVA E ADJUNTA]---[Departamento de Finanças]
 [Departamento de Infraestrutura e Transparência|1  RH remunerado{bg:violet}]
 [CONSELHO FISCAL]---[Departamento de Infraestrutura e Transparência]
-[DIRETORIA EXECUTIVA]---[Departamento de Infraestrutura e Transparência]
+[DIRETORIA EXECUTIVA E ADJUNTA]---[Departamento de Infraestrutura e Transparência]
 ```
+
