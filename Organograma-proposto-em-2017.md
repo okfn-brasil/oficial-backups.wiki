@@ -136,7 +136,7 @@ https://yuml.me/0ba65a2b
 
 -----
 
-Resumo da parte estática (azul) 
+## Resumo da parte estática (azul) 
 
 ![](https://yuml.me/96da0716)
 ```
@@ -150,4 +150,26 @@ Resumo da parte estática (azul)
 
 [CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
 
+```
+
+Resumo2
+
+```
+
+[ASSEMBLEIA|~30 membros efetivos{bg:skyblue}]
+[CONSELHO DELIBETATIVO|~7 conselheiros{bg:skyblue}]
+[CONSELHO FISCAL|~3 conselheiros{bg:skyblue}]
+
+[DIRETORIA EXECUTIVA|2 diretores{bg:skyblue}]
+
+[ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
+[ASSEMBLEIA]---[CONSELHO FISCAL]
+
+[CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
+
+[Departamento de Finanças|1 escrit. contábil{bg:violet}]
+[Departamento de Comunicação|1 RH remunerado{bg:violet}]
+
+[DIRETORIA EXECUTIVA]---[Departamento de Comunicação]
+[DIRETORIA EXECUTIVA]---[Departamento de Finanças]
 ```
