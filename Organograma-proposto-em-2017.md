@@ -132,3 +132,22 @@ Versão compacta:
 ```
 
 https://yuml.me/0ba65a2b
+
+
+-----
+
+Resumo da parte estática (azul) 
+
+![](https://yuml.me/96da0716)
+```
+[ASSEMBLEIA{bg:skyblue}]
+[CONSELHO DELIBETATIVO{bg:skyblue}]
+[CONSELHO FISCAL{bg:skyblue}]
+[DIRETORIA EXECUTIVA{bg:skyblue}]
+
+[ASSEMBLEIA]---[CONSELHO DELIBETATIVO]
+[ASSEMBLEIA]---[CONSELHO FISCAL]
+
+[CONSELHO DELIBETATIVO]---[DIRETORIA EXECUTIVA]
+
+```
