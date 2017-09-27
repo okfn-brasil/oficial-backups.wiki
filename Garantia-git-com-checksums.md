@@ -42,3 +42,8 @@ Ver implementação e usar executável de [`sha3-base58.pl`](https://git.ok.org.
 Quanto à reprodutibilidade do SHA1 apresentado pelo *git*, temos a equivalência <br/>&nbsp; `echo -e 'blob 16\0Hello, \r\nWorld!' | shasum`  <br/>&nbsp; **==** `echo -e 'Hello, \r\nWorld!' | git hash-object --stdin --no-filters`  <br/>e será ainda equivalente com `\n` e 15.
 
 PS: ver também [comentários finais de Linus](http://marc.info/?l=git&m=148787047422954).
+
+----
+
+Quanto à escolha "SHA2 ou SHA3", além do fato de que SHA3 é um complementar de SHA1 (enquanto SHA2 é um similar), a equipe do Keccak lembra do argumento de que todo o processo de construção e validação do SHA3 foi e continua sendo aberto, https://keccak.team/2017/open_source_crypto.html
+   
